@@ -1,0 +1,27 @@
+[
+    {
+        "username": "GokulRaj896",   
+        "password": "GokulRaj9114"
+    },
+    {
+        "username": "SecondUser",
+        "password": "GokulRaj9113"
+    },
+    {
+        "username": "GokulRaj896",
+        "password": "GokulRaj9114"
+    },
+    {
+        "username": "InvalidUsername01",
+        "password": "GokulRaj9114"
+    },
+    {
+        "username": "GokulRaj896",
+        "password": "InvalidPaswordd501" 
+    },
+    {
+        "username": "InvalidUsername01",
+        "password": "InvalidPaswordd501" 
+    }
+
+]

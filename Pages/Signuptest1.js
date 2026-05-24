@@ -18,7 +18,7 @@ export class SignupCaseFirst {
         this.page.once('dialog', async dialog => {
             expect(dialog.message()).toBe('Sign up successful.');
             await dialog.accept();
-        });
+        }) 
 
         await this.signupbutton.click();
         await this.username.waitFor();

@@ -1,7 +1,12 @@
 [
     {
+<<<<<<< HEAD
         "username": "GokulRaj890",   
         "password": "GokulRaj9118"
+=======
+        "username": "GokulRaj591",   
+        "password": "GokulRaj5119"
+>>>>>>> 2510c9e (Updated project from office laptop)
     },
     {
         "username": "SecondUser",

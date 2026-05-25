@@ -11,6 +11,10 @@ test ('Login to page and adding product to cart', async ({page}) => {
 
     const addtocart = new LoginAndCartAddPhone(page)
     await addtocart.goto()
+<<<<<<< HEAD
     await addtocart.addtocart()
+=======
+    await addtocart.addtocartphone()
+>>>>>>> 2510c9e (Updated project from office laptop)
 
 }) 

@@ -33,7 +33,11 @@ export default defineConfig({
     trace: 'on-first-retry',
     headless: false,
     launchOptions: {
+<<<<<<< HEAD
       slowMo: 1500,
+=======
+      slowMo: 1000,
+>>>>>>> 2510c9e (Updated project from office laptop)
     },
   },
 
@@ -47,6 +51,7 @@ export default defineConfig({
    /*  {
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
+<<<<<<< HEAD
     }, */
 
     /* {
@@ -54,6 +59,15 @@ export default defineConfig({
       use: { ...devices['Desktop Safari'] },
     },
  */
+=======
+    },
+
+    {
+      name: 'webkit',
+      use: { ...devices['Desktop Safari'] },
+    }, */
+
+>>>>>>> 2510c9e (Updated project from office laptop)
     /* Test against mobile viewports. */
     // {
     //   name: 'Mobile Chrome',

@@ -119,4 +119,26 @@ export class LoginWithInvalidUserandInvalidPass {
         await this.loginaction.click()
         
     }       
+<<<<<<< HEAD
 }          
+=======
+}          
+
+
+export class Logout{
+        constructor(page){
+        this.page = page
+        this.logoutt = page.locator("#logout2")
+}
+
+async goto ()
+{
+    await this.page.goto("https://www.demoblaze.com/index.html")
+}
+
+async logout()
+{
+  await this.logoutt.click()
+}
+}
+>>>>>>> 2510c9e (Updated project from office laptop)

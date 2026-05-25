@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "playwrightproject",
+=======
+  "name": "playwrightscript",
+>>>>>>> 2510c9e (Updated project from office laptop)
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -9,7 +13,12 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+<<<<<<< HEAD
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.9.1"
+=======
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+>>>>>>> 2510c9e (Updated project from office laptop)
   }
 }
